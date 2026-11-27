@@ -10,6 +10,10 @@ fs_permissions = [
     { access = "read", path = "./scripts/example_config.json" },
 ]
 
+[fmt]
+# gnark's export, kept byte for byte (its sha256 is recorded with the setup)
+ignore = ["src/pico/v3/Groth16Verifier.sol"]
+
 # See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
 
 [lint]
